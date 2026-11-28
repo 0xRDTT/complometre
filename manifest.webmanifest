@@ -1,0 +1,16 @@
+{
+  "name": "Le Complomètre",
+  "short_name": "Complomètre",
+  "description": "Le quiz des théories du complot à jouer entre amis.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8d6038",
+  "theme_color": "#7a5232",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
